@@ -1,0 +1,2 @@
+babel issue : - open eslintrc.json and put this line
+                "extends": ["next/babel", "next/core-web-vitals"],
